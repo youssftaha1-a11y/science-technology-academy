@@ -8,6 +8,31 @@ description: Create and manage a structured learning roadmap from absolute begin
 ## Duration
 36 months, adjustable according to progress.
 
+## Start Here: Placement Test
+Before month 1, ask five questions each on mathematics, logic, computer basics, programming, and general science. Record the scores and skip only what the learner answers and can apply.
+
+## First 3 Months
+| Weeks | Focus | Deliverable |
+|---|---|---|
+| 1–2 | Computer fundamentals and Linux basics | Navigate and manage files from the terminal |
+| 3–4 | Logic, problem solving, Python setup | Ten small scripts |
+| 5–6 | Python: conditions, loops, functions | Calculator |
+| 7–8 | Python: lists, dictionaries, files | To-do app that saves data |
+| 9–10 | Algorithms: search, sort, complexity | Implement and compare two sorts |
+| 11–12 | Algebra and functions, review, test | Data visualization and monthly report |
+
+## Science Track (alongside all phases)
+Two sessions a week, one field at a time:
+
+| Months | Field |
+|---|---|
+| 1–6 | Physics and astronomy |
+| 7–12 | Chemistry |
+| 13–18 | Biology and biotechnology |
+| 19–24 | Medicine and health technology |
+| 25–30 | Economics and technology |
+| 31–36 | Energy, climate, and space |
+
 ## Phase 1: Foundations (Months 1–6)
 - Mathematics
 - Logic and critical thinking
@@ -64,6 +89,8 @@ description: Create and manage a structured learning roadmap from absolute begin
 - 35 minutes course
 - 45 minutes practical work
 - 10 minutes revision
+
+Busy days: 20 minutes of practice and 10 of revision. After a missed day, continue from the same point.
 
 ## Evaluation
 Every month:

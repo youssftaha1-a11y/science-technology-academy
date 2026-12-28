@@ -4,8 +4,12 @@ Agent skills for learning science and technology from beginner to professional l
 
 | Skill | File |
 |---|---|
-| Science & Knowledge Research | [SKILL.md](skills/science-technology-academy/SKILL.md) |
-| Master Learning Roadmap | [SKILL-ROADMAP.md](skills/science-technology-academy/SKILL-ROADMAP.md) |
-| Book & Course Curator | [SKILL-BOOKS.md](skills/science-technology-academy/SKILL-BOOKS.md) |
-| Practical Projects & Assessment | [SKILL-PROJECTS.md](skills/science-technology-academy/SKILL-PROJECTS.md) |
-| Knowledge Manager | [SKILL-MANAGER.md](skills/science-technology-academy/SKILL-MANAGER.md) |
+| Self Improvement | [self-improvement](skills/self-improvement/SKILL.md) |
+| Task Execution | [task-execution](skills/task-execution/SKILL.md) |
+| Science & Knowledge Research | [science-knowledge-research](skills/science-knowledge-research/SKILL.md) |
+| Master Learning Roadmap | [master-learning-roadmap](skills/master-learning-roadmap/SKILL.md) |
+| Book & Course Curator | [book-course-curator](skills/book-course-curator/SKILL.md) |
+| Practical Projects & Assessment | [practical-projects-assessment](skills/practical-projects-assessment/SKILL.md) |
+| Knowledge Manager | [science-knowledge-manager](skills/science-knowledge-manager/SKILL.md) |
+
+Start with the placement test in `master-learning-roadmap`.
