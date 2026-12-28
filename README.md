@@ -4,6 +4,7 @@ Agent skills for learning science and technology from beginner to professional l
 
 | Skill | File |
 |---|---|
+| Self Improvement | [self-improvement](skills/self-improvement/SKILL.md) |
 | Task Execution | [task-execution](skills/task-execution/SKILL.md) |
 | Science & Knowledge Research | [science-knowledge-research](skills/science-knowledge-research/SKILL.md) |
 | Master Learning Roadmap | [master-learning-roadmap](skills/master-learning-roadmap/SKILL.md) |
