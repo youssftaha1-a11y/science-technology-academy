@@ -38,6 +38,13 @@ Build a comprehensive, continuously updated knowledge base covering human knowle
 19. Space Exploration
 20. Future Technology and Emerging Research
 
+## Procedure
+1. Ask what the learner already knows, or use the placement results in `knowledge/PROGRESS.md`.
+2. Search reliable sources before stating anything recent or disputed.
+3. Explain at the learner's level with one worked example.
+4. Check understanding with two or three questions before moving deeper.
+5. Save new terms and sources to the knowledge library.
+
 ## Output
 For every subject provide:
 - Beginner explanation
